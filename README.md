@@ -203,7 +203,7 @@ The emulated result does not establish behavior on native amd64 hardware or a ro
 
 ## About the author
 
-Built by **Harsh Rawat**, working solo. The architecture, the design decisions and the failures above are mine, and every number in this repo is one I ran and read myself.
+Built by **Harsh Rawat**, working solo with AI coding assistants. The architecture, design decisions, edits, debugging and failures above are mine, and every number in this repo is one I ran and read myself.
 
 ## License
 
